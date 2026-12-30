@@ -10,6 +10,10 @@ const initialState: CounterState = {
   isLoading: false
 };
 
+enum CounterActionTypes {
+  Set = '[Counter] Set'
+}
+
 export function reducer(state = initialState, action: CounterActions) {
   switch (action.type) {
     case CounterActionTypes.Set:
@@ -19,10 +23,6 @@ export function reducer(state = initialState, action: CounterActions) {
         isLoading: false
       };
   }
-}
-
-enum CounterActionTypes {
-  Set = '[Counter] Set'
 }
 
 interface CounterActions {
